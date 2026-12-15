@@ -12,8 +12,19 @@ We keep licensing simple and zero-friction so everyone can explore freely withou
 
 - **Code → MIT ([`LICENSE`](LICENSE))**: Everything in `src/`, plus scripts, shaders, and build/config files, is licensed under the MIT License.
 - **Assets & Docs → CC0 1.0 ([`LICENSE-ASSETS`](LICENSE-ASSETS))**: Everything in `assets/` and `docs/` — art, sprites, audio, 3D models, writing, and design notes — is dedicated to the public domain under CC0 1.0 Universal.
-- **No contracts to sign**: There's no CLA or paperwork. By contributing via a pull request, commit, or sharing work in team chat to be added here, you agree your contribution falls under these terms.
+- **No contracts to sign**: There's no CLA or paperwork. By contributing via a pull request or commit, you agree your contribution falls under these terms.
 - **Open forever, with a private fork option**: Everything in this discovery repo stays open-source permanently. If a core group forms later and decides to build a serious or commercial release, they're completely free to fork this repo privately and keep their new work closed from that point on.
+
+---
+
+## Contributing via PRs & Private Forks
+
+- **Keep contributions in Git, not chat:** Submit code and assets through GitHub Pull Requests rather than dropping snippets or files in Slack for someone else to copy-paste. PRs keep the commit history clear and automatically license your contribution under this repo's MIT / CC0 terms (via GitHub's "inbound = outbound" rule).
+- **Taking a fork private or commercial:** Anyone—solo or as a core team—can fork this repo privately and build a commercial game from it. To keep a commercial release clean:
+  - **Code (MIT):** Include a copy of this repo's `LICENSE` file in your release (such as a `LICENSES.txt` file or an in-game open-source licenses screen) if any original MIT code stays in the final build.
+  - **Assets (CC0):** No credit or notice required.
+  - **Use a fresh name:** Give your commercial game its own title and branding so there is no overlap or confusion with this public learning repo.
+  - **The public base stays open:** Everything pushed here remains open-source permanently; all new work in your private fork is yours to keep closed.
 
 ---
 
